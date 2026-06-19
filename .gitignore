@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+private-keys/
+
+# IDE
+.DS_Store
+*.log
+.cursor/
+.claude/
+
+# Build artifacts
+dist/
+out/
+cache/
+broadcast/
+artifacts/
+typechain-types/
+deployments/localhost/
+.next/
+.vercel/
+
+# ADK local storage
+.adk/
